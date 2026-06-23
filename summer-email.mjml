@@ -18,7 +18,7 @@
     <!-- Logo -->
     <mj-section background-color="#ffffff">
       <mj-column>
-        <mj-image src="img/logo.png" width="110px" href="#" alt="Happy Paws" />
+        <mj-image src="https://luish-martinezf.github.io/az-email-test/img/logo.png" width="110px" href="#" alt="Happy Paws" />
       </mj-column>
     </mj-section>
 
@@ -33,28 +33,28 @@
         <mj-button background-color="#F97316" color="#FFFFFF" font-size="16px" align="center" padding="15px 30px" border-radius="3px" href="https://mjml.io" padding-left="25px" padding-right="25px" padding-bottom="10px">SHOP NOW</mj-button>
       </mj-column>
       <mj-column width="380px" padding="0">
-        <mj-image src="img/main-hero.png" width="380px" padding="0" />
+        <mj-image src="https://luish-martinezf.github.io/az-email-test/img/main-hero.png" width="380px" padding="0" />
       </mj-column>
     </mj-section>
 
     <!-- Bar icons -->
     <mj-section  padding-bottom="30px" padding-top="30px">
       <mj-column>
-        <mj-image mj-class="bar-icon" src="img/free-delivery.png" />
+        <mj-image mj-class="bar-icon" src="https://luish-martinezf.github.io/az-email-test/img/free-delivery.png" />
         <mj-text mj-class="bar-text">
           <p style="font-size: 15px;font-weight: bold;">FREE SHIPPING</p>
           <p>On all orders over $100</p>
         </mj-text>
       </mj-column>
       <mj-column>
-        <mj-image mj-class="bar-icon" src="img/high-quality.png" />
+        <mj-image mj-class="bar-icon" src="https://luish-martinezf.github.io/az-email-test/img/high-quality.png" />
         <mj-text mj-class="bar-text">
           <p style="font-size: 15px;font-weight: bold;">PREMIUM QUALITY</p>
           <p>Built for everyday play</p>
         </mj-text>
       </mj-column>
       <mj-column>
-        <mj-image mj-class="bar-icon" src="img/dog.png" />
+        <mj-image mj-class="bar-icon" src="https://luish-martinezf.github.io/az-email-test/img/dog.png" />
         <mj-text mj-class="bar-text">
           <p style="font-size: 15px;font-weight: bold;">PET APPROVED</p>
           <p>Tested by happy pets</p>
@@ -74,22 +74,22 @@
 
       <mj-section>
         <mj-column width="50%" padding-bottom="15px" vertical-align="bottom">
-          <mj-image src="img/ball.png" align="center" padding-bottom="0" width="150px" />
+          <mj-image src="https://luish-martinezf.github.io/az-email-test/img/ball.png" align="center" padding-bottom="0" width="150px" />
           <mj-text align="center" font-size="16px" font-weight="bold">Balls</mj-text>
           <mj-button mj-class="outline-button">EXPLORE</mj-button>
         </mj-column>
         <mj-column width="50%" padding-bottom="15px" vertical-align="bottom">
-          <mj-image src="img/chew-toy.png" align="center" padding-bottom="0" width="150px" />
+          <mj-image src="https://luish-martinezf.github.io/az-email-test/img/chew-toy.png" align="center" padding-bottom="0" width="150px" />
           <mj-text align="center" font-size="16px" font-weight="bold">Chew Toys</mj-text>
           <mj-button mj-class="outline-button">EXPLORE</mj-button>
         </mj-column>
         <mj-column width="50%" padding-bottom="15px" vertical-align="bottom">
-          <mj-image src="img/rope.png" align="center" padding-bottom="0" width="150px" />
+          <mj-image src="https://luish-martinezf.github.io/az-email-test/img/rope.png" align="center" padding-bottom="0" width="150px" />
           <mj-text align="center" font-size="16px" font-weight="bold">Rope Toys</mj-text>
           <mj-button mj-class="outline-button">EXPLORE</mj-button>
         </mj-column>
         <mj-column width="50%" padding-bottom="15px" vertical-align="bottom">
-          <mj-image src="img/interactive.png" align="center" padding-bottom="0" width="150px" />
+          <mj-image src="https://luish-martinezf.github.io/az-email-test/img/interactive.png" align="center" padding-bottom="0" width="150px" />
           <mj-text align="center" font-size="16px" font-weight="bold">Interactive Toys</mj-text>
           <mj-button mj-class="outline-button">EXPLORE</mj-button>
         </mj-column>
@@ -99,7 +99,7 @@
     <!-- Beds hero code -->
     <mj-section padding-bottom="0px" padding-top="0" background-color="#FFF7ED">
       <mj-column width="350px" padding="0">
-        <mj-image src="img/sleeping-cat.png" width="350px" padding="0" />
+        <mj-image src="https://luish-martinezf.github.io/az-email-test/img/sleeping-cat.png" width="350px" padding="0" />
       </mj-column>
       <mj-column width="250px" padding-bottom="25px" padding-top="10px">
         <mj-text align="left" color="#0F172A" font-size="16px" padding-left="25px" padding-right="25px" padding-bottom="10px" padding-top="10px">
