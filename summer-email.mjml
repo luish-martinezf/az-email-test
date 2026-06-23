@@ -1,0 +1,163 @@
+<mjml>
+  <mj-head>
+    <mj-attributes>
+      <mj-class name="bar-icon" width="60px" padding-left="25px" padding-right="25px" padding-bottom="0px" padding-top="0" />
+      <mj-class name="bar-text" align="center" color="#0F172A" font-size="13px" padding-left="25px" padding-right="25px" padding-bottom="0px" padding-top="0" />
+      <mj-class name="outline-button" border="2px solid #F97316" background-color="transparent" color="#F97316" font-size="16px" align="center" padding="15px 30px" border-radius="3px" href="https://mjml.io" padding-left="25px" padding-right="25px" padding-bottom="10px" />
+    </mj-attributes>
+    <mj-style inline="inline">
+      .footer-link {
+        color: #000000;
+        font-size: 12px;
+        text-decoration: none;
+        font-weight: bold;
+      }
+    </mj-style>
+  </mj-head>
+  <mj-body background-color="#d2eeff">
+    <!-- Logo -->
+    <mj-section background-color="#ffffff">
+      <mj-column>
+        <mj-image src="img/logo.png" width="110px" href="#" alt="Happy Paws" />
+      </mj-column>
+    </mj-section>
+
+    <!-- Hero banner -->
+    <mj-section padding-bottom="0px" padding-top="0" background-color="#DBEAFE">
+      <mj-column width="220px" padding-bottom="0">
+        <mj-text align="left" color="#0F172A" font-size="34px" padding-left="25px" padding-right="25px" padding-bottom="10px" padding-top="10px">
+          <p style="color: #F97316; font-weight: bold;">35% OFF</p>
+          <p style="font-size: 16px; color: #033866; font-weight: bold;">Summer Essentials</p>
+          <p style="font-size: 13px">Make a splash this season with our premium collection of water-safe toys and tropical accessories for your furry best friends.<br /></p>
+        </mj-text>
+        <mj-button background-color="#F97316" color="#FFFFFF" font-size="16px" align="center" padding="15px 30px" border-radius="3px" href="https://mjml.io" padding-left="25px" padding-right="25px" padding-bottom="10px">SHOP NOW</mj-button>
+      </mj-column>
+      <mj-column width="380px" padding="0">
+        <mj-image src="img/main-hero.png" width="380px" padding="0" />
+      </mj-column>
+    </mj-section>
+
+    <!-- Bar icons -->
+    <mj-section  padding-bottom="30px" padding-top="30px">
+      <mj-column>
+        <mj-image mj-class="bar-icon" src="img/free-delivery.png" />
+        <mj-text mj-class="bar-text">
+          <p style="font-size: 15px;font-weight: bold;">FREE SHIPPING</p>
+          <p>On all orders over $100</p>
+        </mj-text>
+      </mj-column>
+      <mj-column>
+        <mj-image mj-class="bar-icon" src="img/high-quality.png" />
+        <mj-text mj-class="bar-text">
+          <p style="font-size: 15px;font-weight: bold;">PREMIUM QUALITY</p>
+          <p>Built for everyday play</p>
+        </mj-text>
+      </mj-column>
+      <mj-column>
+        <mj-image mj-class="bar-icon" src="img/dog.png" />
+        <mj-text mj-class="bar-text">
+          <p style="font-size: 15px;font-weight: bold;">PET APPROVED</p>
+          <p>Tested by happy pets</p>
+        </mj-text>
+      </mj-column>
+    </mj-section>
+
+    <!-- Shop by Category -->
+    <mj-wrapper padding="0" gap="0" background-color="#FFFFFF">
+      <mj-section padding-top="30px" padding-bottom="0">
+        <mj-column>
+          <mj-text align="center" font-size="25px" font-weight="bold">
+            Shop by Category
+          </mj-text>
+        </mj-column>
+      </mj-section>
+
+      <mj-section>
+        <mj-column width="50%" padding-bottom="15px" vertical-align="bottom">
+          <mj-image src="img/ball.png" align="center" padding-bottom="0" width="150px" />
+          <mj-text align="center" font-size="16px" font-weight="bold">Balls</mj-text>
+          <mj-button mj-class="outline-button">EXPLORE</mj-button>
+        </mj-column>
+        <mj-column width="50%" padding-bottom="15px" vertical-align="bottom">
+          <mj-image src="img/chew-toy.png" align="center" padding-bottom="0" width="150px" />
+          <mj-text align="center" font-size="16px" font-weight="bold">Chew Toys</mj-text>
+          <mj-button mj-class="outline-button">EXPLORE</mj-button>
+        </mj-column>
+        <mj-column width="50%" padding-bottom="15px" vertical-align="bottom">
+          <mj-image src="img/rope.png" align="center" padding-bottom="0" width="150px" />
+          <mj-text align="center" font-size="16px" font-weight="bold">Rope Toys</mj-text>
+          <mj-button mj-class="outline-button">EXPLORE</mj-button>
+        </mj-column>
+        <mj-column width="50%" padding-bottom="15px" vertical-align="bottom">
+          <mj-image src="img/interactive.png" align="center" padding-bottom="0" width="150px" />
+          <mj-text align="center" font-size="16px" font-weight="bold">Interactive Toys</mj-text>
+          <mj-button mj-class="outline-button">EXPLORE</mj-button>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    <!-- Beds hero code -->
+    <mj-section padding-bottom="0px" padding-top="0" background-color="#FFF7ED">
+      <mj-column width="350px" padding="0">
+        <mj-image src="img/sleeping-cat.png" width="350px" padding="0" />
+      </mj-column>
+      <mj-column width="250px" padding-bottom="25px" padding-top="10px">
+        <mj-text align="left" color="#0F172A" font-size="16px" padding-left="25px" padding-right="25px" padding-bottom="10px" padding-top="10px">
+          <p style="color: #64748B; font-weight: bold;">Use code: COMFY25</p>
+          <p style="font-size: 13px">Get 25% Off All Beds & Comfort Items. Because every summer adventure needs a cozy landing spot.</p>
+        </mj-text>
+        <mj-button background-color="#F97316" color="#FFFFFF" font-size="16px" align="center" padding="15px 30px" border-radius="3px" href="#" padding-left="10px" padding-right="10px" padding-bottom="10px">SHOP COLLECTION</mj-button>
+      </mj-column>
+    </mj-section>
+
+    <!-- Footer -->
+    <mj-wrapper background-color="#FFFFFF">
+      <!-- Social media icons -->
+      <mj-section>
+        <mj-column>
+          <mj-social font-size="15px" icon-size="30px" mode="horizontal">
+            <mj-social-element name="facebook" href="#" padding-right="25px" />
+            <mj-social-element name="instagram" href="#" padding-right="25px" />
+            <mj-social-element name="pinterest" href="#" padding-right="25px" />
+            <mj-social-element name="x" href="#" padding-right="25px" />
+            <mj-social-element name="youtube" href="#" />
+          </mj-social>
+        </mj-column>
+      </mj-section>
+      
+      <!-- Links -->
+      <mj-section>
+        <mj-column>
+          <mj-text align="center">
+            <p style="margin:0; padding-bottom: 10px; font-size: 12px; margin-bottom:10px; font-weight: normal;">
+              <a href="#" class="footer-link">
+                Privacy Policy
+              </a>&nbsp;&nbsp;|&nbsp;&nbsp;
+              <a href="#" class="footer-link">
+                Blog
+              </a>&nbsp;&nbsp;|&nbsp;&nbsp;
+              <a href="#" class="footer-link">
+                Customer Service
+              </a>&nbsp;&nbsp;|&nbsp;&nbsp;
+              <a href="#" class="footer-link">
+                Unsubscribe
+              </a>
+              <br />
+              <br />
+              <br />
+              <br />
+              <a href="tel:+526141234567" style="text-decoration: none; font-weight: bold; color: #000000;">+52 (614) 123-4567</a><br /><br />
+              123 North Leroux Street, Flagstaff, AZ 86001
+            </p>
+          </mj-text>
+          <mj-text align="center">
+            © 2026 Happy Paws.
+          </mj-text>
+        </mj-column>
+      </mj-section>
+    </mj-wrapper>
+
+    
+  </mj-body>
+
+</mjml>
